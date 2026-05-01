@@ -1,0 +1,96 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights & checkpoints (too large for GitHub)
+checkpoints/
+runs/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+
+# Datasets (never commit datasets)
+data/bdd100k/
+data/PA100K/
+PA100K/
+*.zip
+*.tar
+*.tar.gz
+
+# Visualizations output
+visualizations/
+
+# Logs
+*.log
+*.log.*
+logs/
+
+# Word documents (personal reports)
+*.docx
+
+# Backup files
+*.backup*
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Temporary
+*.tmp
+temp/
+old/
+项目结构.txt
+
+# Claude session files
+.claude/
+
+# Personal session notes & guides
+SESSION_NOTES.md
+EVALUATION_GUIDE.md
+RESUME_TRAINING_GUIDE.md
+START_TRAINING_FROM_EPOCH24.md
+TRAIN_FROM_EPOCH24_GUIDE.md
+attribute_task_diagnosis.md
+attribute_training_guide.md
+消融实验方案.md
+消融实验结果补充.md
+本周周报_消融实验.md
+评测说明.txt
+
+# Report generation scripts (personal use)
+create_report*.py
+create_weekly_report*.py
+generate_complete_report.py
+generate_sota_report.py
+generate_weekly_report*.py
+generate_showcase.py
+gen_diagram.py
+
+# Misc artifacts
+nul
+architecture_diagram.xml
+train(1).txt
