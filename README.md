@@ -1,6 +1,6 @@
 # Lightweight Multi-Task Visual Perception
 
-A lightweight multi-task learning framework for simultaneous **object detection**, **semantic segmentation**, and **pedestrian attribute recognition** in autonomous driving scenarios.
+A lightweight multi-task learning framework for simultaneous **object detection**, **semantic segmentation**, and **pedestrian attribute recognition** in autonomous driving scenarios. Designed for edge deployment with 28.15M parameters and 38 FPS inference speed.
 
 ## Architecture
 
@@ -100,7 +100,7 @@ python evaluate_model.py --model checkpoints/best.pt
 python evaluate_model.py --model model.onnx
 ```
 
-## Export
+## Export to ONNX
 
 ```bash
 python export_onnx.py --checkpoint checkpoints/best.pt --output model.onnx
